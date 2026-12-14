@@ -12,6 +12,10 @@
 - `assets/img/` — 자취템 상품 이미지(쿠팡 파트너스 API 제공 이미지) · `og_cover.png`
 - `assets/fonts/` — Pretendard woff2 (SIL Open Font License)
 
-배포: GitHub Pages (main 브랜치 루트).
+배포: GitHub Pages (main 브랜치 루트) 또는 Netlify 등 정적 호스팅.
+
+배포 후 체크
+- `index.html`의 `og:url` / `og:image`를 실제 도메인으로 바꾸세요(현재는 `https://aimoneynote-hub.pages.dev/` 기준).
+- 쿠팡 파트너스 단축링크는 발급 시점 상품 기준입니다. 시간이 지나면 판매 종료·가격 변동이 있을 수 있으니 월 1회 새 링크로 교체하세요.
 
 쿠팡 파트너스 고지: 이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (파트너스 ID `AF9948729`)
